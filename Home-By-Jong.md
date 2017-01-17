@@ -1,2 +1,2 @@
-Welcome to the soa_group6 wiki!
+Welcome to the soa_group6 wiki! <br>
 Create by Jong
