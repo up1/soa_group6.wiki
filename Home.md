@@ -3,3 +3,5 @@
 Nothing here :v
 
 [Link To Home By Jong](Home By Jong)
+
+[Link To Lorem Ipsum](Lorem Ipsum)
