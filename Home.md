@@ -1,1 +1,3 @@
-Welcome to the soa_group6 wiki!
+## Welcome to the Group 6 wiki!
+
+Nothing here :v
