@@ -6,7 +6,7 @@ Download ตัว Demo Service ได้ [ที่นี่](https://github.co
 
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/rundemoservice2.png)
 
-เปิด command line แล้วเปลี่ยน Directory ไปที่ Folder ตัว demo service จากนั้นเปลี่ยน Directory folder user-service
+เปิด command line แล้วเปลี่ยน Directory ไปที่ Folder ตัว demo service จากนั้นเปลี่ยน Directory ของ folder user-service
 
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/rundemoservice3.png)
 
