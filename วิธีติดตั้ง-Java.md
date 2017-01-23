@@ -32,3 +32,6 @@
 [วิธีการ set PATH ของ Java](SET PATH)
 
 และ ติดตั้ง Apache Maven ในลำดับต่อไป
+
+***
+[กลับหน้าหลัก](https://github.com/up1/soa_group6/wiki)
