@@ -10,7 +10,7 @@ Download ตัว Demo Service ได้ [ที่นี่](https://github.co
 
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/rundemoservice3.png)
 
-ทำการ build package โดยใช้ คำสั่ง `mvn clean package` <br> (หาก build package ครั้งแรก ระบบจะทำการ Download สิ่งที่จำเป็นทั้งหมดก่อน อาจใช้เวลาซักครู่)
+ทำการ build package โดยใช้ คำสั่ง `mvn clean package` <br> (หาก build package ครั้งแรก ระบบจะทำการ Download สิ่งที่จำเป็นทั้งหมดก่อน อาจใช้เวลาสักครู่)
 
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/rundemoservice4.png)
 
