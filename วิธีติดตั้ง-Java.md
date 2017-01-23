@@ -31,9 +31,10 @@
 
 [วิธีการ set PATH ของ Java](SET PATH)
 
-และ ติดตั้ง Apache Maven ในลำดับต่อไป
+***
 
-[วิธีการติดตั้งของ Apache Maven](วิธีการติดตั้ง Apache Maven)
+หากยังไม่ได้ติดตั้ง Apache Maven คลิก [ที่นี่](วิธีติดตั้ง Apache Maven) 
+ถ้าติดตั้งและ set path ของ Java และ Apache Maven แล้ว [ทดสอบ](Run Demo Service) ได้เลย
 
 ***
 [กลับหน้าหลัก](Home)
