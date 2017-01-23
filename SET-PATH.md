@@ -1,13 +1,15 @@
-1. Open CMD <br>
-2. go to directory of Java or Apache Maven <br>
-3. input command <br>
+1. เปิด command line <br>
+2. ไป Directory ของ Java หรือ Apache Maven <br>
+3. พิมพ์ คำสั่ง <br>
 
-* # For Java <br>
+* # สำหรับ Java <br>
 set JAVA_HOME=C:\Program Files\Java\jdk1.8.0_91 <br>
 set PATH=.;%JAVA_HOME%\bin;%PATH%
 
-* # For Apache Maven <br>
+* # สำหรับ Apache Maven <br>
 set MAVEN_HOME=C:\apache-maven-3.3.9<br>
 set PATH=.;%MAVEN_HOME%\bin;%PATH%
 
-[Link To Home](Home)
+**ทั้งนี้เนื่องจากการ set path แบบนี้เป็นการ set บน temporary (ชั่วคราว) หากปิด command line แล้วการ set path จะหายไป ดังนั้นหากจะต้องทำการใช้คำสั่งของ Java หรือ Apache Maven อย่าพึ่งปิด command line จนกว่าจะปิด service**
+
+[กลับหน้าหลัก](Home)
