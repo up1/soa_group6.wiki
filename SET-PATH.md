@@ -1,5 +1,5 @@
-1.Open CMD
-2.input command
+1.Open CMD <br>
+2.input command <br>
 set JAVA_HOME=C:\Program Files\Java\jdk1.8.0_91 <br>
 set PATH=.;%JAVA_HOME%\bin;%PATH%
 
