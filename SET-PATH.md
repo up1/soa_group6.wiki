@@ -10,7 +10,7 @@
 `set MAVEN_HOME=C:\apache-maven-3.3.9`<br>
 `set PATH=.;%MAVEN_HOME%\bin;%PATH%`
 
-**ทั้งนี้เนื่องจากการ set path แบบนี้เป็นการ set บน temporary (ชั่วคราว) หากปิด command line แล้วการ set path ดังกล่าวจะหายไป ดังนั้นหากจะต้อ'การใช้คำสั่งของ Java หรือ Apache Maven อย่าพึ่งปิด command line จนกว่าจะปิด service**
+**ทั้งนี้เนื่องจากการ set path แบบนี้เป็นการ set บน temporary (ชั่วคราว) หากปิด command line แล้วการ set path ดังกล่าวจะหายไป ดังนั้นหากจะต้องการใช้คำสั่งของ Java หรือ Apache Maven อย่าพึ่งปิด command line จนกว่าจะเลิกใช้**
 
 ***
 หากยังไม่ได้ติดตั้ง Java คลิก [ที่นี่](วิธีติดตั้ง Java) <br>
