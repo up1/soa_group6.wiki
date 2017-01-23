@@ -2,7 +2,7 @@
 
 Nothing here :v
 
-[Link To Home By Jong](Home By Jong)
+[How To set path](SET PATH)
 
 [Link To Lorem Ipsum](Lorem Ipsum)
 
