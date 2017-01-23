@@ -1,5 +1,6 @@
 1. Open CMD <br>
-2. input command <br>
+2. go to directory of Java or Apache Maven <br>
+3. input command <br>
 
 * # For Java <br>
 set JAVA_HOME=C:\Program Files\Java\jdk1.8.0_91 <br>
