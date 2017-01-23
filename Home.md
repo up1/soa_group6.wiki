@@ -6,6 +6,8 @@
 
 * [วิธีการ set path](SET PATH)
 
+* [ทดสอบรัน Demo Service](Run Demo Service)
+
 ***
 
 * [Link To Lorem Ipsum](Lorem Ipsum)
