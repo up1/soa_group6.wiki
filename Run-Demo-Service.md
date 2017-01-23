@@ -10,7 +10,7 @@ Download ตัว Demo Service ได้ [ที่นี่](https://github.co
 
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/rundemoservice3.png)
 
-ทำการ build package โดยใช้ คำสั่ง mvn clean package (หาก build package ครั้งแรก จะทำการ Download Library ทั้งหมดจาก Server อาจใช้เวลาซักครู่)
+ทำการ build package โดยใช้ คำสั่ง mvn clean package (หาก build package ครั้งแรก จะทำการ Download สิ่งที่จำเป็นทั้งหมดจาก Server อาจใช้เวลาซักครู่)
 
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/rundemoservice4.png)
 
@@ -18,7 +18,7 @@ Run ตัว demo service โดยจะ Run ไฟล์ .jar ที่อย
 
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/rundemoservice5.png)
 
-จากนั้น Service ก็จะเริ่มทำงาน โดยสามารถทดสอบ Service ได้โดยการเข้าไปที่ http://localhost:9001/user แล้วจะได้ผลลัพธ์ตามรูป
+จากนั้น Service จะเริ่มทำงาน โดยสามารถทดสอบ Service ได้โดยการเข้าไปที่ http://localhost:9001/user แล้วจะได้ผลลัพธ์ตามรูป
 
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/rundemoservice6.png)
 
