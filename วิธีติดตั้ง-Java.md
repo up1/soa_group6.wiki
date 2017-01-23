@@ -7,7 +7,7 @@
 
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/installjava3.png)
 
-ตั้งค่าการติดตั้ง (ในที่นี้ใช้ Default ของตัวติดตั้ง)
+ตั้งค่าการติดตั้ง (ในที่นี้ใช้ Default ของตัวติดตั้ง) จากนั้น กด Next
 
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/installjava4.png)
 
@@ -15,7 +15,7 @@
 
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/installjava5.png)
 
-ตั้งค่าที่อยู่ของ Java (ในที่นี้ใช้ Default ของตัวติดตั้ง)
+ตั้งค่าที่อยู่ของ Java (ในที่นี้ใช้ Default ของตัวติดตั้ง) จากนั้น กด Next
 
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/installjava5_1.png)
 
