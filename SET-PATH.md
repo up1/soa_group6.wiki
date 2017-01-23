@@ -13,8 +13,9 @@ set PATH=.;%MAVEN_HOME%\bin;%PATH%
 **ทั้งนี้เนื่องจากการ set path แบบนี้เป็นการ set บน temporary (ชั่วคราว) หากปิด command line แล้วการ set path ดังกล่าวจะหายไป ดังนั้นหากจะต้องทำการใช้คำสั่งของ Java หรือ Apache Maven อย่าพึ่งปิด command line จนกว่าจะปิด service**
 
 ***
-
-เมื่อติดตั้งและ set path ของ Java และ Apache Maven เรียบร้อยแล้วก็เริ่ม [ทดสอบ](Run Demo Service) ได้เลย
+หากยังไม่ได้ติดตั้ง Java คลิก [ที่นี่](วิธีติดตั้ง Java) <br>
+หากยังไม่ได้ติดตั้ง Apache Maven คลิก [ที่นี่](วิธีติดตั้ง Apache Maven) <br>
+เมื่อติดตั้งและ set path ของ Java และ Apache Maven แล้ว [ทดสอบ](Run Demo Service) ได้เลย
 
 ***
 
