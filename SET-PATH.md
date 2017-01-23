@@ -3,12 +3,12 @@
 3. พิมพ์ คำสั่ง <br>
 
 * # สำหรับ Java <br>
-set JAVA_HOME=C:\Program Files\Java\jdk1.8.0_91 <br>
-set PATH=.;%JAVA_HOME%\bin;%PATH%
+`set JAVA_HOME=C:\Program Files\Java\jdk1.8.0_91` <br>
+`set PATH=.;%JAVA_HOME%\bin;%PATH%`
 
 * # สำหรับ Apache Maven <br>
-set MAVEN_HOME=C:\apache-maven-3.3.9<br>
-set PATH=.;%MAVEN_HOME%\bin;%PATH%
+`set MAVEN_HOME=C:\apache-maven-3.3.9`<br>
+`set PATH=.;%MAVEN_HOME%\bin;%PATH%`
 
 **ทั้งนี้เนื่องจากการ set path แบบนี้เป็นการ set บน temporary (ชั่วคราว) หากปิด command line แล้วการ set path ดังกล่าวจะหายไป ดังนั้นหากจะต้อ'การใช้คำสั่งของ Java หรือ Apache Maven อย่าพึ่งปิด command line จนกว่าจะปิด service**
 
