@@ -1,6 +1,6 @@
 ## Welcome to the Group 6 wiki!
 
-* [วิธีติดตั้ง Java](วิธีติดตั้ง Java)
+* [วิธีการติดตั้ง Java](วิธีติดตั้ง Java)
 
 * [วิธีการติดตั้ง Apache Maven](วิธีติดตั้ง Apache Maven)
 
