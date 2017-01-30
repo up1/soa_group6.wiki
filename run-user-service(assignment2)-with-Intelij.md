@@ -8,7 +8,7 @@
 3. พิมพ์ คำสั่ง `mvn clean package` ใน command line ของ Intelij
 4. เปิด service ด้วยการพิมพ์คำสั่ง `java -jar ./target/user-service.jar`
 
-### แบบที่ 1 ตั้งค่า การรัน Service เอาไว้
+### แบบที่ 2 ตั้งค่า การรัน Service เอาไว้
 1. Download หรือ clone project มาก่อน
 2. เปิด project ด้วย Intelij
 3. ไปที่ปุ่มที่มี Select Run / Debug Configuration แล้ว กดเลือก Edit Configuration
