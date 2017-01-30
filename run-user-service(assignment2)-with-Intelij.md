@@ -7,6 +7,7 @@
 2. เปิด project ด้วย Intelij
 3. พิมพ์ คำสั่ง `mvn clean package` ใน command line ของ Intelij
 4. เปิด service ด้วยการพิมพ์คำสั่ง `java -jar ./target/user-service.jar`
+5. ทดลองเข้า service ด้วยการเข้า browser แล้วไปที่ http://localhost:9001/user
 
 ### แบบที่ 2 ตั้งค่า การรัน Service เอาไว้
 1. Download หรือ clone project มาก่อน
