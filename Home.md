@@ -11,6 +11,7 @@
 
 ## Assignment 2
 * [run user service(assignment2) with Intelij] (run user service(assignment2) with Intelij)
+* ส่วนที่แก้ไขเพิ่มเติมจากของอาจารย์
 
 ***
 
