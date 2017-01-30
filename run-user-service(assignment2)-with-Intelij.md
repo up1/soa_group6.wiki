@@ -11,7 +11,15 @@
 ### แบบที่ 2 ตั้งค่า การรัน Service เอาไว้
 1. Download หรือ clone project มาก่อน
 2. เปิด project ด้วย Intelij
-3. ไปที่ปุ่มที่มี Select Run / Debug Configuration แล้ว กดเลือก Edit Configuration
-4. กดไปที่เครื่องหมาย + แล้วเลือก JAR Application
+3. ไปที่ปุ่มที่มี Select Run / Debug Configuration แล้ว กดเลือก Edit Configuration <br>
+![](https://github.com/up1/soa_group6/blob/master/img_wiki/runassignment2_1.png)
+4. กดไปที่เครื่องหมาย + แล้วเลือก JAR Application <br>
+![](https://github.com/up1/soa_group6/blob/master/img_wiki/runassignment2_2.png)
 5. ตั้งค่า Directory ของ Path to JAR(ที่อยู่ของไฟล์ jar เมื่อสั่ง clean install) และ Working Directory (ที่อยู่ของไฟล์ project)
+![](https://github.com/up1/soa_group6/blob/master/img_wiki/runassignment2_3.png)
 6. ตั้งค่า การรันคำสั่ง build ของ Apache Maven โดยกด + จากนั้น พิมพ์คำสั่ง `clean install` แล้วกด OK
+![](https://github.com/up1/soa_group6/blob/master/img_wiki/runassignment2_4.png) <br>
+![](https://github.com/up1/soa_group6/blob/master/img_wiki/runassignment2_5.png) <br>
+![](https://github.com/up1/soa_group6/blob/master/img_wiki/runassignment2_6.png)
+7. กดปุ่ม run เพื่อทำการ build และ เปิด service <br>
+![](https://github.com/up1/soa_group6/blob/master/img_wiki/runassignment2_7.png)
