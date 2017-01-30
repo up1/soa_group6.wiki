@@ -76,3 +76,5 @@ INSERT INTO demo.users values(17,'f17','l17');
 @Controller
 ```
 เพื่อให้สามารถติดต่อกับ ไฟล์ .js ได้
+***
+[กลับหน้าหลัก](Home)
