@@ -25,3 +25,7 @@
 7. กดปุ่ม run เพื่อทำการ build และ เปิด service <br>
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/runassignment2_7.png)
 8. ทดลองเข้า service ด้วยการเข้า browser แล้วไปที่ `http://localhost:9001/user`
+
+***
+
+[กลับหน้าหลัก] (Home)
