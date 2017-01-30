@@ -69,7 +69,7 @@ INSERT INTO demo.users values(15,'f15','l15');
 INSERT INTO demo.users values(16,'f16','l16');
 INSERT INTO demo.users values(17,'f17','l17');
 ```
-
+***
 เนื่องจาก assignment นี้ ทางกลุ่มได้มีการทำ service แสดงตารางแยกออกต่างหาก ซึ่งทำให้ในไฟล์ UserController.java ต้องมีการเพิ่ม
 ```
 @CrossOrigin
