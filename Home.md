@@ -11,7 +11,7 @@
 
 ## Assignment 2
 * [run user service(assignment2) with Intelij] (run user service(assignment2) with Intelij)
-* ส่วนที่แก้ไขเพิ่มเติมจากของอาจารย์
+* [การสร้างฐานข้อมูลและตารางข้อมูล](การสร้างฐานข้อมูลและตารางข้อมูล)
 
 ***
 
