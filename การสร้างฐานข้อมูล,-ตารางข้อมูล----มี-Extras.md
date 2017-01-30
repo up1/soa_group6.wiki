@@ -36,6 +36,7 @@ CREATE TABLE USERS
 ```
 
 ***
+# Extras
 เนื่องจาก ใน assignment นี้ จะมีไฟล์ชื่อ schema.sql ซึ่งจะมีการสร้าง table ใหม่ตลอดๆเวลา โดยหากพบว่าในเครื่องมี table ชื่อ USERS แล้วจะทำการลบ table นั้นออกไปแล้วสร้าง table USERS ใหม่อีกครั้ง โดยทุกครั้งในการสร้าง table ใหม่จะมีการใส่ข้อมูลใหม่ตลอด โดยใช้ `INSERT INTO <ชื่อ table> values(<ค่าที่จะเพิ่ม>);` โดยจะเห็นใน code ต่อไปนี้
 
 schema.sql
@@ -68,3 +69,10 @@ INSERT INTO demo.users values(15,'f15','l15');
 INSERT INTO demo.users values(16,'f16','l16');
 INSERT INTO demo.users values(17,'f17','l17');
 ```
+
+เนื่องจาก assignment นี้ ทางกลุ่มได้มีการทำ service แสดงตารางแยกออกต่างหาก ซึ่งทำให้ในไฟล์ UserController.java ต้องมีการเพิ่ม
+```
+@CrossOrigin
+@Controller
+```
+เพื่อให้สามารถติดต่อกับ ไฟล์ .js ได้
