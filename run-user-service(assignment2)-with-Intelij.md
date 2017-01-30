@@ -14,4 +14,4 @@
 3. ไปที่ปุ่มที่มี Select Run / Debug Configuration แล้ว กดเลือก Edit Configuration
 4. กดไปที่เครื่องหมาย + แล้วเลือก JAR Application
 5. ตั้งค่า Directory ของ Path to JAR(ที่อยู่ของไฟล์ jar เมื่อสั่ง clean install) และ Working Directory (ที่อยู่ของไฟล์ project)
-6. ตั้งค่า การรันคำสั่ง build ของ Apache Maven โดยกด + จากนั้น พิมพ์คำสั่ง clean install แล้วกด OK
+6. ตั้งค่า การรันคำสั่ง build ของ Apache Maven โดยกด + จากนั้น พิมพ์คำสั่ง `clean install` แล้วกด OK
