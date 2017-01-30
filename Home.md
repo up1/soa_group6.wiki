@@ -10,6 +10,7 @@
 * [ทดสอบรัน Demo Service](Run Demo Service)
 
 ## Assignment 2
+* run user service(assignment2) with Intelij (run user service(assignment2) with Intelij)
 
 ***
 
