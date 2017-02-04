@@ -14,9 +14,9 @@
 * [การสร้างฐานข้อมูลและตารางข้อมูล](การสร้างฐานข้อมูล, ตารางข้อมูล (มี Extras))
 
 ## Assignment 3
-* การติดตั้ง Go Lang
-* การ set path github
-* การติดตั้ง silk
+* [การติดตั้ง Go Programming Language](https://github.com/up1/soa_group6/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87-Go-Programming-Language)
+* [การ set path ของ git](https://github.com/up1/soa_group6/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3-set-path-%E0%B8%82%E0%B8%AD%E0%B8%87-git)
+* [การ set go path และ ติดตั้ง silk](https://github.com/up1/soa_group6/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3-set-go-path-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87-silk)
 * ทดสอบ API โดย silk
 
 ***
