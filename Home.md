@@ -13,6 +13,12 @@
 * [run user service(assignment2) with Intelij] (run user service(assignment2) with Intelij)
 * [การสร้างฐานข้อมูลและตารางข้อมูล](การสร้างฐานข้อมูล, ตารางข้อมูล (มี Extras))
 
+## Assignment 3
+* การติดตั้ง Go Lang
+* การ set path github
+* การติดตั้ง silk
+* ทดสอบ API โดย silk
+
 ***
 
 * [Link To Lorem Ipsum](Lorem Ipsum)
