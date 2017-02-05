@@ -8,6 +8,6 @@
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/installgo6.png) <br>
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/installgo7.png) <br>
 
-ขั้นตอนต่อไปคือ การ set path ของ git คลิก [ที่นี่](--)<br>
+ขั้นตอนต่อไปคือ การ set path ของ git คลิก [ที่นี่](https://github.com/up1/soa_group6/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3-set-path-%E0%B8%82%E0%B8%AD%E0%B8%87-git)<br>
 ***
 [กลับหน้าหลัก](Home)
