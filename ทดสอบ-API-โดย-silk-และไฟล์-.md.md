@@ -49,3 +49,8 @@ Perform a find user information with id `1`.
 4.พิมพ์คำสั่ง `silk -silk.url="http://localhost:8882/"  get_user_by_id.md` เพื่อทดสอบ<br>
 _http://localhost:8882/ คือที่อยู่เวลา Run API stubby4j-5.0.0.jar หากใช้ API อื่นๆที่อยู่จะเปลี่ยนตามที่ set ไว้ ใน API_ <br>
 5.หากผลการทดสอบสำเร็จ จะขึ้นดังภาพ
+
+
+***
+
+[กลับหน้าหลัก](Home)
