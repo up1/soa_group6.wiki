@@ -4,7 +4,7 @@
 
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/setpathgit1.png)
 
-ขั้นตอนต่อไป ติดตั้ง Silk โดยใช้ Go Programming Language คลิก [ที่นี่](---)
+ขั้นตอนต่อไป ติดตั้ง Silk โดยใช้ Go Programming Language คลิก [ที่นี่](https://github.com/up1/soa_group6/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3-set-go-path-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87-silk)
 
 ***
 
