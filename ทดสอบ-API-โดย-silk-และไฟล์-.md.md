@@ -21,7 +21,7 @@ Perform a find user information with id `1`.
 {"id":3,"firstname":"f3","lastname":"l3"}
     ```
 ```
-4.เปิด Command line อีกหน้าต่างและไป Directory ที่ติดตั้ง silk และไฟล์ .md พิมพ์คำสั่ง `silk -silk.url="http://localhost:9001/"  get_user_by_id.md` เพื่อทดสอบ<br>
+4.เปิด Command line อีกหน้าต่างและไป Directory ที่ติดตั้ง silk และไฟล์ .md พิมพ์คำสั่ง `silk -silk.url=http://localhost:9001/  get_user_by_id.md` เพื่อทดสอบ<br>
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/runapi1.png) <br>
 5.หากผลการทดสอบสำเร็จ จะขึ้นดังภาพ <br>
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/runapi2.png) <br>
