@@ -4,7 +4,7 @@
 3. พิมพ์คำสั่ง `go get github.com/matryer/silk` <br> 
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/setgopathandsilk2.png) <br>
 
-ขั้นตอนต่อไป ทดสอบ API โดยใช้ silk และ ไฟล์.md คลิก [ที่นี่](--)
+ขั้นตอนต่อไป ทดสอบ API โดยใช้ silk และ ไฟล์.md คลิก [ที่นี่](--https://github.com/up1/soa_group6/wiki/%E0%B8%97%E0%B8%94%E0%B8%AA%E0%B8%AD%E0%B8%9A-API-%E0%B9%82%E0%B8%94%E0%B8%A2-silk-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C-.md)
 
 ***
 
