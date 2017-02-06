@@ -17,7 +17,7 @@
 * [การติดตั้ง Go Programming Language](https://github.com/up1/soa_group6/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87-Go-Programming-Language)
 * [การ set path ของ git](https://github.com/up1/soa_group6/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3-set-path-%E0%B8%82%E0%B8%AD%E0%B8%87-git)
 * [การ set go path และ ติดตั้ง silk](https://github.com/up1/soa_group6/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3-set-go-path-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87-silk)
-* ทดสอบ API โดย silk
+* [ทดสอบ API โดย silk](https://github.com/up1/soa_group6/wiki/%E0%B8%97%E0%B8%94%E0%B8%AA%E0%B8%AD%E0%B8%9A-API-%E0%B9%82%E0%B8%94%E0%B8%A2-silk-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C-.md)
 
 ***
 
