@@ -21,10 +21,10 @@
 
 ***
 # Project
-* List of Requirements
+* [List of Requirements](https://docs.google.com/document/d/1F1eDVqf2pDq9QtgqZjJugetwW-bOdVicPCnxpmGS9xI/edit) 
 * Identify the state transitions
-* Identify the resources
-* Design the media types
+* [Identify the resources](https://docs.google.com/document/d/1o5KxxachBuw76-oo84dLN1h1XWYnXHAWW8hYtODGHIU/edit)
+* [Design the media types](https://docs.google.com/document/d/1kS2YJYglZDYS7dbstO2bYdr_456CROCCHUGitKjX2NE/edit)
 * Service Blueprint
 
 ***
