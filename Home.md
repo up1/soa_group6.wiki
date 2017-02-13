@@ -21,6 +21,7 @@
 
 ***
 # Project
+* [Intro](Project)
 * [List of Requirements](https://docs.google.com/document/d/1F1eDVqf2pDq9QtgqZjJugetwW-bOdVicPCnxpmGS9xI/edit) 
 * Identify the state transitions
 * [Identify the resources](https://docs.google.com/document/d/1o5KxxachBuw76-oo84dLN1h1XWYnXHAWW8hYtODGHIU/edit)
@@ -29,9 +30,6 @@
 
 ***
 
-
 * [Link To Lorem Ipsum](Lorem Ipsum)
-
-* [Project](Project)
 
 ![](http://i.giphy.com/btLpk1eWSyM4U.gif)
