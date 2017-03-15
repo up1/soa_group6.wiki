@@ -26,3 +26,5 @@
 สั่ง Start xampp <br>
 `sudo /opt/lampp/lampp start`<br>
 ลองเข้าด้วย public IP ที่ได้มา
+![](https://github.com/up1/soa_group6/blob/master/img_wiki/google%20cloud/05.JPG) <br>
+![](https://github.com/up1/soa_group6/blob/master/img_wiki/google%20cloud/06.JPG) <br>
