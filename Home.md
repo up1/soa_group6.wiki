@@ -35,7 +35,3 @@
 * [Design the media types](https://docs.google.com/document/d/1kS2YJYglZDYS7dbstO2bYdr_456CROCCHUGitKjX2NE/edit)
 * [Service Blueprint](https://www.draw.io/?state=%7B%22folderId%22:%220B7EKk3eb_W9GV194WGc0SVU1bDA%22,%22action%22:%22create%22,%22userId%22:%22110918128249736313952%22%7D#G0B7EKk3eb_W9GazVUNWJyWHdZVlU)
 ***
-
-* [Link To Lorem Ipsum](Lorem Ipsum)
-
-![](http://i.giphy.com/btLpk1eWSyM4U.gif)
