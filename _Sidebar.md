@@ -1,5 +1,6 @@
 ### Google Cloud Platform
 * [สมัครและลงxampp](https://github.com/up1/soa_group6/wiki/***Google-Cloud-Platform***)
+* [แก้ปัญหา Access forbidden!](Access-forbidden!-PHPMyAdmin)
 
 ## Assignment 1
 * [วิธีการติดตั้ง Java](วิธีติดตั้ง-Java)
