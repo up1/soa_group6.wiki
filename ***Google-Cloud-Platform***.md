@@ -6,11 +6,11 @@
 คลิ๊กไปที่ สร้าง
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/google%20cloud/01.JPG)
 
-กำหนดชื่อให้เรียบร้อย
+กำหนดชื่อให้เรียบร้อย <br>
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/google%20cloud/02.JPG)
 
-ติ๊กอนุญาติ http แล้วกดสร้าง รอเวลาซักครู่นึง
+ติ๊กอนุญาติ http แล้วกดสร้าง รอเวลาซักครู่นึง <br>
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/google%20cloud/02-5.JPG)
 
-กดที่ SSH เพื่อต่อไปยัง VM ที่สร้างขึ้น
-![](https://github.com/up1/soa_group6/blob/master/img_wiki/google%20cloud/02.JPG)
+กดที่ SSH เพื่อต่อไปยัง VM ที่สร้างขึ้น<br>
+![](https://github.com/up1/soa_group6/blob/master/img_wiki/google%20cloud/03.JPG)
