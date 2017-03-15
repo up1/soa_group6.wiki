@@ -5,8 +5,8 @@
 ***
 แก้ใขไฟล์<br>
 `sudo nano /opt/lampp/etc/extra/httpd-xampp.conf`<br>
-![](https://github.com/up1/soa_group6/blob/master/img_wiki/google%20cloud/08.JPG)
-เพิ่มคำสั่งว่า
+![](https://github.com/up1/soa_group6/blob/master/img_wiki/google%20cloud/08.JPG)<br>
+เพิ่มคำสั่งว่า <br>
 ```
 #
 # New XAMPP security concept
@@ -17,7 +17,6 @@
 ErrorDocument 403 /error/XAMPP_FORBIDDEN.html.var
 </LocationMatch>
 ```
-<br>
 ทำการsave แล้วrestart xampp <br>
-`sudo /opt/lampp/lampp restart`<br>
+`sudo /opt/lampp/lampp restart` <br>
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/google%20cloud/09.JPG)
