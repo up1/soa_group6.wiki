@@ -3,6 +3,7 @@
 ### Google Cloud Platform
 * [สมัครและลงxampp](https://github.com/up1/soa_group6/wiki/***Google-Cloud-Platform***)
 * [แก้ปัญหา Access forbidden!](Access-forbidden!-PHPMyAdmin)
+* [วิธีการติดตั้งและใช้งาน JRE 8 บน Linux](https://github.com/up1/soa_group6/wiki/%E0%B8%A7%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%87%E0%B8%B2%E0%B8%99-JRE-8-%E0%B8%9A%E0%B8%99-Linux)
 
 ## Assignment 1
 * [วิธีการติดตั้ง Java](วิธีติดตั้ง-Java)
