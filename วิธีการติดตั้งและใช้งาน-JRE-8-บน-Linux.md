@@ -10,7 +10,7 @@
 
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/setup-jre8/setup-jre8-3.png)
 
-ทำการแตกไฟล์ ใช้คำสั่ง `sudo tar -zxf file -C /path/to/dir`
+ทำการแตกไฟล์ โดยใช้คำสั่ง `sudo tar -zxf file -C /path/to/dir`
 
 ![](https://github.com/up1/soa_group6/blob/master/img_wiki/setup-jre8/setup-jre8-4.png)
 
