@@ -1,5 +1,3 @@
-## ER Diagram
-
 ### DATABASE: DOCUMENT_MANAGER
 **TABLE: USERS**<br>
 -user_id<br>
@@ -36,5 +34,8 @@
 -doc_id<br>
 -shares_id<br>
 
+### ER Diagram
+
+![](https://github.com/up1/soa_group6/blob/master/docs/pictures/database/database.PNG)
 
 
