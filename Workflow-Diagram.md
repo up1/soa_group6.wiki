@@ -1,0 +1,19 @@
+**Create new document**
+
+![](https://github.com/up1/soa_group6/blob/master/docs/pictures/workflow/flow1.PNG)
+
+**View document info**
+
+![](https://github.com/up1/soa_group6/blob/master/docs/pictures/workflow/flow2.PNG)
+
+**Delete document**
+
+![](https://github.com/up1/soa_group6/blob/master/docs/pictures/workflow/flow3.PNG)
+
+**Revoke**
+
+
+
+**Share document to other department**
+
+
