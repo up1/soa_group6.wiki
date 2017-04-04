@@ -36,6 +36,6 @@
 
 ### ER Diagram
 
-![](https://github.com/up1/soa_group6/blob/master/docs/pictures/database/database.PNG)
+![](https://github.com/up1/soa_group6/blob/master/img_wiki/db.JPG)
 
 
