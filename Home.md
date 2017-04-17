@@ -27,7 +27,11 @@
 ## Assignment 4
 * [Cross Origin Resource Sharing](Cross-Origin-Resource-Sharing-(CORS))
 
+## Monitoring with Grafana
+* [Monitoring with Grafana](https://github.com/up1/soa_group6/wiki/Monitoring-with-Grafana)
+
 ***
+
 # Project
 * [Intro](Project)
 * [List of Requirements](https://docs.google.com/document/d/1F1eDVqf2pDq9QtgqZjJugetwW-bOdVicPCnxpmGS9xI/edit) 
