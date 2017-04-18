@@ -40,7 +40,7 @@
 * [Design the media types](https://docs.google.com/document/d/1h_Ph3gKuqdL5WMqMKrsWK_vDtwNa7CaP1KwHLejrQ3Y/edit)
 * [Service Blueprint](https://www.draw.io/?state=%7B%22ids%22:%5B%220BwxYJ8rcIMSIRW1KN25rSjh0OTQ%22%5D,%22action%22:%22open%22,%22userId%22:%22110918128249736313952%22%7D#G0BwxYJ8rcIMSIRW1KN25rSjh0OTQ)
 * [System Prototype](https://marvelapp.com/2c41h7f)
-* [Database](https://github.com/up1/soa_group6/blob/master/img_wiki/db.JPG)
+* [Database](https://www.draw.io/?state=%7B%22ids%22:%5B%220B7EKk3eb_W9GenE0SXV5VUE1RFE%22%5D,%22action%22:%22open%22,%22userId%22:%22110918128249736313952%22%7D#G0B7EKk3eb_W9GenE0SXV5VUE1RFE)
 ***
 
 
