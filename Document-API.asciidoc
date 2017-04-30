@@ -1,0 +1,63 @@
+## Get all documents
+**GET /documents**<br>
+
+response
+```
+- id: 1
+  tag: non-urgent
+  title: I need healing!
+  description: Lorem ipsum dolor sit amet...
+  lastUpdated: 1492447382967
+  department:
+    id: 3
+    name: Shimada Department
+  shared: true
+  files:
+  - name: Receipt_from_angela.pdf
+    size: 69 KB
+    time: 1492447382967
+    revision: 1
+    id: 14
+  - name: genji.jpg
+    size: 1 MB
+    time: 1492447382967
+    revision: 2
+    id: 15
+- id: 2
+  tag: urgent
+  title: xDDDDDD
+  description: Lorem ipsum dolor sit amet...
+  lastUpdated: 1492447382967
+  department:
+    id: 2
+    name: Human Resource Department
+  shared: false
+  files:
+  - name: test.pdf
+    size: 420 KB
+    time: 1492447382967
+    revision: 1
+    id: 16
+```
+
+## Create a document
+**POST /documents**<br>
+
+request
+```title: Sample Document
+description: Sample Document Description
+tag: general
+user_id: 2
+```
+
+response
+
+success
+```
+  message: Sample Document has been created
+```
+error
+```
+  message: Sample Document cannot be created
+```
+
