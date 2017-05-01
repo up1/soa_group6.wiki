@@ -76,3 +76,37 @@
 </tr>
 </tbody>
 </table>
+
+***
+# Share Service
+<table>
+<thead>
+<tr>
+    <th>Resource</th>
+    <th>HTTP Method</th>
+    <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+    <td>/documents/{id}/shares</td>
+    <td>GET</td>
+    <td>Get sharing statuses from a document</td>
+</tr>
+<tr>
+    <td>/documents/{id}/shares</td>
+    <td>POST</td>
+    <td>Share a document</td>
+</tr>
+<tr>
+    <td>/documents/{id}/shares</td>
+    <td>DELETE</td>
+    <td>Revoke sharing from a document</td>
+</tr>
+<tr>
+    <td>/documents/{id}/shares/all</td>
+    <td>DELETE</td>
+    <td>Revoke all sharing from a document</td>
+</tr>
+</tbody>
+</table>
