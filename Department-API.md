@@ -3,12 +3,20 @@
 
 response
 ```
-- id: 1
-  name: Developer
-- id: 2
-  name: Art
-- id: 3
-  name: HR
+[
+{
+    "id": 1,
+    "name": "Developer"
+},
+{
+    "id": 2,
+    "name": "Art"
+},
+{
+    "id": 3,
+    "name": "HR"
+}
+]
 ```
 
 ## Get a department
@@ -16,6 +24,8 @@ response
 
 response
 ```
-- id: 1
-  name: Developer
+{
+    "id": 1,
+    "name": "Developer"
+}
 ```
