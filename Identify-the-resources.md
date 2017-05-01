@@ -110,3 +110,30 @@
 </tr>
 </tbody>
 </table>
+
+***
+# Department Service
+<table>
+<thead>
+<tr>
+    <th>Resource</th>
+    <th>HTTP Method</th>
+    <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+    <td>/departments</td>
+    <td>GET</td>
+    <td>Get all departments</td>
+</tr>
+<tr>
+    <td>/departments/{id}</td>
+    <td>GET</td>
+    <td>Get a department</td>
+</tr>
+</tbody>
+</table>
+
+
+
