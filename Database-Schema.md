@@ -1,0 +1,1 @@
+![](https://github.com/up1/soa_group6/blob/master/img_wiki/Database%20Schema.png)
