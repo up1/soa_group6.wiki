@@ -126,10 +126,12 @@ response
 
 - success
 ```
+success:
   message: Sample Document has been created
 ```
 - error
 ```
+error:
   message: Sample Document cannot be created
 ```
 
@@ -147,12 +149,14 @@ response
 
 - success
 ```
-message: Document has been updated
+success:
+  message: Document has been updated
 ```
 
 - error
 ```
-message: Document cannot be updated
+error:
+  message: Document cannot be updated
 ```
 
 ## Delete a document
@@ -162,12 +166,14 @@ response
 
 - success
 ```
-message: This document has been deleted
+success:
+  message: This document has been deleted
 ```
 
 - error
 ```
-message: This document cannot be deleted
+error:
+  message: This document cannot be deleted
 ```
 
 ## Get document owner (department)
