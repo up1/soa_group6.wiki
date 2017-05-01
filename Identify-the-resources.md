@@ -123,6 +123,50 @@
 </thead>
 <tbody>
 <tr>
+    <td>/users</td>
+    <td>POST</td>
+    <td>Create User</td>
+</tr>
+<tr>
+    <td>/users/{id}</td>
+    <td>GET</td>
+    <td>Get a user information</td>
+</tr>
+<tr>
+    <td>/users</td>
+    <td>DELETE</td>
+    <td>Delete user</td>
+</tr>
+<tr>
+    <td>/users/selfUpdate</td>
+    <td>PUT</td>
+    <td>Let's user update pass and username by him self</td>
+</tr>
+<tr>
+    <td>/users</td>
+    <td>PUT</td>
+    <td>Update user information</td>
+</tr>
+<tr>
+    <td>/users/resetPwd</td>
+    <td>PUT</td>
+    <td>reset password</td>
+</tr>
+</tbody>
+</table>
+
+***
+# Department Service
+<table>
+<thead>
+<tr>
+    <th>Resource</th>
+    <th>HTTP Method</th>
+    <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
     <td>/departments</td>
     <td>GET</td>
     <td>Get all departments</td>
@@ -135,5 +179,26 @@
 </tbody>
 </table>
 
-
-
+***
+# File Service
+<table>
+<thead>
+<tr>
+    <th>Resource</th>
+    <th>HTTP Method</th>
+    <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+    <td>/documents/{docid}/{fileid}/{revision}/{filename}.+</td>
+    <td>GET</td>
+    <td>Download a file</td>
+</tr>
+<tr>
+    <td>/documents/{id}/files?filename={filename}&revision={fileRevision}&id={fileId}</td>
+    <td>GET</td>
+    <td>Download a file</td>
+</tr>
+</tbody>
+</table>
