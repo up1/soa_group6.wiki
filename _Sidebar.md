@@ -31,7 +31,6 @@
 ***
 
 # Project
-* [Intro](Project)
 * [List of Requirements](List-the-requirements) 
 * [Identify the state transitions](https://www.draw.io/?state=%7B%22ids%22:%5B%220BwxYJ8rcIMSIN0duOFhPd2hwem8%22%5D,%22action%22:%22open%22,%22userId%22:%22110918128249736313952%22%7D#G0BwxYJ8rcIMSIN0duOFhPd2hwem8)
 * [Identify the resources](Identify-the-resources)
