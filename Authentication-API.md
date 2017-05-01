@@ -29,7 +29,7 @@ response<br>
     "admin": false,
     "first_name": "Thanaphat",
     "last_name": "Thanawatpanya",
-    "password_changed": false,
+    "password_changed": 0,
     "department":
      {
          id: 2
