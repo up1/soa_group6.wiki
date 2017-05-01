@@ -4,7 +4,7 @@
 request<br>
 ```
 {
-    "username": "user"
+    "username": "user".
     "password": "pass"
 }
 ```
@@ -21,20 +21,20 @@ response<br>
 response<br>
 ```
 {
-    "iss": "DocuPool"
-    "sub": "user"
-    "iat": 1492447382967
-    "id": 11
-    "username": "melonmint"
-    "admin": false
-    "first_name": "Thanaphat"
-    "last_name": "Thanawatpanya"
-    "password_changed": false
+    "iss": "DocuPool",
+    "sub": "user",
+    "iat": 1492447382967,
+    "id": 11,
+    "username": "melonmint",
+    "admin": false,
+    "first_name": "Thanaphat",
+    "last_name": "Thanawatpanya",
+    "password_changed": false,
     "department":
      {
          id: 2
          name: "Developer"
-     }
+     },
 }
 ```
 
