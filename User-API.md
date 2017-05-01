@@ -3,26 +3,38 @@
 
 request
 ```
-username: melonmint
-first_name: Thanaphat
-last_name: Thanawatpanya
-role: 0
-department:
-  id: 4
+{
+    "username": "melonmint",
+    "first_name": "Thanaphat",
+    "last_name": "Thanawatpanya",
+    "role": 0,
+    "department":
+    {
+        "id": 4
+    }
+}
 ```
 
 response
 - success
 ```
-success:
-  message: User has been created
-  username: melonmint
-  password: 6c8a9f5d-ee05-4e96-a3ff-8462d9fe7129
+{
+    "success":
+    {
+        "message": "User has been created",
+        "username": "melonmint",
+        "password": "6c8a9f5d-ee05-4e96-a3ff-8462d9fe7129",
+    }
+}
 ```
 - error
 ```
-error:
-  message: User cannot be created
+{
+    "error":
+    {
+         "message": "User cannot be created"
+    }
+}
 ```
 
 ## Get a user information
@@ -31,15 +43,19 @@ error:
 
 response
 ```
-id: 11
-username: melonmint
-first_name: Thanaphat
-last_name: Thanawatpanya
-role: 0
-department:
-  id: 2
-  name: Developer
-password_changed: false
+{
+    "id": 11,
+    "username": "melonmint",
+    "first_name": "Thanaphat",
+    "last_name": "Thanawatpanya",
+    "role": 0,
+    "department":
+    {
+        "id": 2,
+        "name": "Developer"
+    },
+    "password_changed": false
+}
 ```
 
 ## Delete a user
@@ -47,12 +63,16 @@ password_changed: false
 
 request
 ```
-id: 11
+{
+    "id": 11
+}
 ```
 
 response
 ```
-message: User has been deleted!
+{
+    "message": "User has been deleted!"
+}
 ```
 
 ## Update username and password (by user)
@@ -60,14 +80,18 @@ message: User has been deleted!
 
 request
 ```
-id: 11
-username: melonmint
-password: 123456
+{
+    "id": 11,
+    "username": "melonmint",
+    "password": "123456"
+}
 ```
 
 response
 ```
-message: Your information has been updated!
+{
+    "message": "Your information has been updated!"
+}
 ```
 
 ## Update user information
@@ -75,16 +99,22 @@ message: Your information has been updated!
 
 request
 ```
-id: 11
-username: melonmint
-first_name: Thanaphat
-last_name: Thanawatpanya
-department:
-  id: 4
+{
+    "id": 11,
+    "username": "melonmint",
+    "first_name": "Thanaphat",
+    "last_name": "Thanawatpanya",
+    "department":
+    {
+        "id": 4
+    }
+}
 ```
 response
 ```
-message: Your information has been updated!
+{
+    "message": "Your information has been updated!"
+}
 ```
 
 ## Reset password
@@ -92,9 +122,13 @@ message: Your information has been updated!
 
 request
 ```
-id: 11
+{
+    "id": 11
+}
 ```
 response
 ```
-message: Password has reset!
+{
+    "message": "Password has reset!"
+}
 ```
