@@ -10,7 +10,10 @@ response
     "title": "I need healing!",
     "description": "Lorem ipsum dolor sit amet...",
     "lastUpdated": 1492447382967,
-    "department": 3,
+    "department"{
+        "id": 3
+        "name": "Shimada Department"
+    },
     "files": [
     {
         "name": "Receipt_from_angela.pdf",
@@ -34,7 +37,10 @@ response
     "title": "xDDDDDD",
     "description": "Lorem ipsum dolor sit amet...",
     "lastUpdated": 1492447382967,
-    "department": 2,
+    "department"{
+        "id": 3
+        "name": "Shimada Department"
+    },
     "files": [
     {
         "name": "test.pdf",
