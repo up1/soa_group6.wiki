@@ -149,19 +149,18 @@ response
 ```
 
 ## Create a document
-**POST /documents**
+**POST /documents** 
 
-request
+request (form-data)
 ```
-{
-    "title": "Sample Document",
-    "description": "Sample Document Description",
-    "tag": "general",
-    "user_id": 2
-}
+title: Sample Document
+description: Sample Document Description
+tag: general
+user_id: 2
+file: [abc.doc, dd.txt]
 ```
 
-response
+response(json)
 
 - success
 ```
