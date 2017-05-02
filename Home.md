@@ -46,4 +46,5 @@
 * [Share API](https://github.com/up1/soa_group6/wiki/Share-API)
 * [Department API](https://github.com/up1/soa_group6/wiki/Department-API)
 * [User API](https://github.com/up1/soa_group6/wiki/User-API)
+* [File API](https://github.com/up1/soa_group6/wiki/File-API)
 ***
