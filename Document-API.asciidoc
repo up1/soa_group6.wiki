@@ -11,39 +11,39 @@ response
     "description": "Lorem ipsum dolor sit amet...",
     "lastUpdated": 1492447382967,
     "department": 3,
-  "files": [
-  {
-    "name": "Receipt_from_angela.pdf",
-    "size": 69,
-    "time": 1492447382967,
-    "revision": 1,
-    "id": 14
-  },
-  {
-    "name": genji.jpg,
-    "size": 1,
-    "time": 1492447382967,
-    "revision": 2,
-    "id": 15
-  }
- ]
+    "files": [
+    {
+        "name": "Receipt_from_angela.pdf",
+        "size": 69,
+        "time": 1492447382967,
+        "revision": 1,
+        "id": 14
+    },
+    {
+        "name": genji.jpg,
+        "size": 1,
+        "time": 1492447382967,
+        "revision": 2,
+        "id": 15
+    }
+    ]
 },
 {
-  "id": 2,
-  "tag": "urgent",
-  "title": "xDDDDDD",
-  "description": "Lorem ipsum dolor sit amet...",
-  "lastUpdated": 1492447382967,
-  "department": 2,
-  "files": [
-  {
-    "name": "test.pdf",
-    "size": 420,
-    "time": 1492447382967,
-    "revision": 1,
-    "id": 16,
-  }
-  ]
+    "id": 2,
+    "tag": "urgent",
+    "title": "xDDDDDD",
+    "description": "Lorem ipsum dolor sit amet...",
+    "lastUpdated": 1492447382967,
+    "department": 2,
+    "files": [
+    {
+        "name": "test.pdf",
+        "size": 420,
+        "time": 1492447382967,
+        "revision": 1,
+        "id": 16,
+    }
+    ]
 }
 ]
 ```
@@ -54,30 +54,30 @@ response
 response
 ```
 {
-  "id": 1,
-  "tag": "non-urgent",
-  "title": "I need healing!",
-  "description": "Lorem ipsum dolor sit amet...",
-  "lastUpdated": 1492447382967,
-  "department":
-   {
-    "id": 3,
-    "name": "Shimada Department"
-   },
-  "files":[
-   {
-    "name": "Receipt_from_angela.pdf",
-    "size": 69,
-    "time": 1492447382967,
-    "revision": 1
-   },
-   {
-    "name": "genji.jpg",
-    "size": 1,
-    "time": 1492447382967,
-    "revision": 2
-   }
-  ]
+    "id": 1,
+    "tag": "non-urgent",
+    "title": "I need healing!",
+    "description": "Lorem ipsum dolor sit amet...",
+    "lastUpdated": 1492447382967,
+    "department":
+    {
+        "id": 3,
+        "name": "Shimada Department"
+    },
+    "files":[
+    {
+        "name": "Receipt_from_angela.pdf",
+        "size": 69,
+        "time": 1492447382967,
+        "revision": 1
+    },
+    {
+        "name": "genji.jpg",
+        "size": 1,
+        "time": 1492447382967,
+        "revision": 2
+    }
+    ]
 }
 ```
 
@@ -88,61 +88,62 @@ response
 ```
 [
 {
-  "id": 1,
-  "tag": "non-urgent",
-  "title": "I need healing!",
-  "description": "Lorem ipsum dolor sit amet...",
-  "lastUpdated": 1492447382967,
-  "department":
-  {
-    "id": 3,
-    "name": "Shimada Department"
-  },
-  "shared": true,
-  "files": [
-  {
-    "name": "Receipt_from_angela.pdf",
-    "size": 69,
-    "time": 1492447382967,
-    "revision": 1,
-    "id": 14
-  },
-  {
-    "name": "genji.jpg",
-    "size": 1,
-    "time": 1492447382967,
-    "revision": 2,
-    "id": 15
-  ]
-},
-{
-  "id": 4,
-  "tag": "non-urgent",
-  "title": "I need healing!",
-  "description": "Lorem ipsum dolor sit amet...",
-  "lastUpdated": 1492447382967,
-  "department":
-  {
-    "id": 3,
-    "name": "Shimada Department"
-  },
-  "shared": true,
-  "files":[
+    "id": 1,
+    "tag": "non-urgent",
+    "title": "I need healing!",
+    "description": "Lorem ipsum dolor sit amet...",
+    "lastUpdated": 1492447382967,
+    "department":
+    {
+        "id": 3,
+        "name": "Shimada Department"
+    },
+   "shared": true,
+   "files": [
    {
-    "name": "Receipt_from_angela.pdf",
-    "size": 69,
-    "time": 1492447382967,
-    "revision": 1,
-    "id": 16
+       "name": "Receipt_from_angela.pdf",
+       "size": 69,
+       "time": 1492447382967,
+       "revision": 1,
+       "id": 14
    },
    {
-    "name": "genji.jpg",
-    "size": 1,
-    "time": 1492447382967,
-    "revision": 2,
-    "id": 17
+       "name": "genji.jpg",
+       "size": 1,
+       "time": 1492447382967,
+       "revision": 2,
+       "id": 15
    }
-  ]
+   ]
+},
+{
+    "id": 4,
+    "tag": "non-urgent",
+    "title": "I need healing!",
+    "description": "Lorem ipsum dolor sit amet...",
+    "lastUpdated": 1492447382967,
+    "department":
+    {
+        "id": 3,
+        "name": "Shimada Department"
+    },
+    "shared": true,
+    "files":[
+    {
+        "name": "Receipt_from_angela.pdf",
+        "size": 69,
+        "time": 1492447382967,
+        "revision": 1,
+        "id": 16
+    },
+    {
+        "name": "genji.jpg",
+        "size": 1,
+        "time": 1492447382967,
+        "revision": 2,
+        "id": 17
+    }
+    ]
 }
 ]
 ```
@@ -165,19 +166,19 @@ response
 - success
 ```
 {
-"success":
- {  
-     "message": "Sample Document has been created"
- }
+    "success":
+    {  
+        "message": "Sample Document has been created"
+    }
 }
 ```
 - error
 ```
 {
-"error":
- {  
-     "message": "Sample Document cannot be created"
- }
+    "error":
+    {  
+        "message": "Sample Document cannot be created"
+    }
 }
 ```
 
@@ -198,20 +199,20 @@ response
 - success
 ```
 {
-"success":
-  {
-      "message": "Document has been updated"
-  }
+    "success":
+    {
+        "message": "Document has been updated"
+    }
 }
 ```
 
 - error
 ```
 {
- "error":
- {
-     "message": "Document cannot be updated"
- }
+    "error":
+    {
+        "message": "Document cannot be updated"
+    }
 }
 ```
 
@@ -223,20 +224,20 @@ response
 - success
 ```
 {
-"success":
-  {
-      "message": "This document has been deleted"
-  }
+    "success":
+    {
+        "message": "This document has been deleted"
+    }
 }
 ```
 
 - error
 ```
 {
-"error":
- {
-      "message": "This document cannot be deleted"
- }
+    "error":
+    {
+        "message": "This document cannot be deleted"
+    }
 }
 ```
 
