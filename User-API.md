@@ -75,8 +75,8 @@ response
 }
 ```
 
-## Update username and password (by user)
-**PUT /users/selfUpdate**
+## Let's user update username by him self.
+**PUT /users/selfUpdate/username**
 
 request
 ```
@@ -84,6 +84,25 @@ request
     "id": 11,
     "username": "melonmint",
     "password": "123456"
+}
+```
+
+response
+```
+{
+    "message": "Your information has been updated!"
+}
+```
+
+## Let's user update password by him self.
+**PUT /users/selfUpdate/password**
+
+request
+```
+{
+    "id": 11,
+    "oldPassword": "1234567",
+    "newPassword": "123456"
 }
 ```
 
