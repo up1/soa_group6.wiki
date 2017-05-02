@@ -5,17 +5,12 @@ response
 ```
 [
 { 
-  "id": 1,
-  "tag": "non-urgent",
-  "title": "I need healing!",
-  "description": "Lorem ipsum dolor sit amet...",
-  "lastUpdated": 1492447382967,
-  "department":
-   {
-       "id": 3
-       "name": "Shimada Department"
-   },
-  "shared": true,
+    "id": 1,
+    "tag": "non-urgent",
+    "title": "I need healing!",
+    "description": "Lorem ipsum dolor sit amet...",
+    "lastUpdated": 1492447382967,
+    "department": 3,
   "files": [
   {
     "name": "Receipt_from_angela.pdf",
@@ -39,12 +34,7 @@ response
   "title": "xDDDDDD",
   "description": "Lorem ipsum dolor sit amet...",
   "lastUpdated": 1492447382967,
-  "department":
-  {
-    "id": 2,
-    "name": "Human Resource Department",
-  },
-  "shared": false,
+  "department": 2,
   "files": [
   {
     "name": "test.pdf",
@@ -74,7 +64,6 @@ response
     "id": 3,
     "name": "Shimada Department"
    },
-  "shared": true
   "files":[
    {
     "name": "Receipt_from_angela.pdf",
