@@ -32,12 +32,17 @@
 
 # Project
 * [List of Requirements](List-the-requirements) 
-* [Identify the state transitions](https://www.draw.io/?state=%7B%22ids%22:%5B%220BwxYJ8rcIMSIN0duOFhPd2hwem8%22%5D,%22action%22:%22open%22,%22userId%22:%22110918128249736313952%22%7D#G0BwxYJ8rcIMSIN0duOFhPd2hwem8)
-* [Identify the resources](Identify-the-resources)
-* [Design the media types](https://docs.google.com/document/d/1h_Ph3gKuqdL5WMqMKrsWK_vDtwNa7CaP1KwHLejrQ3Y/edit)
-* [Service Blueprint](https://www.draw.io/?state=%7B%22ids%22:%5B%220BwxYJ8rcIMSIRW1KN25rSjh0OTQ%22%5D,%22action%22:%22open%22,%22userId%22:%22110918128249736313952%22%7D#G0BwxYJ8rcIMSIRW1KN25rSjh0OTQ)
+* [Workflow](Workflow)
+* [Resources](Identify-the-resources)
+* [Media types](https://github.com/up1/soa_group6/blob/master/mediatype.yml)
 * [System Prototype](https://marvelapp.com/2c41h7f)
-* [Database](https://github.com/up1/soa_group6/blob/master/img_wiki/db.JPG)
+* [Database Schema](Database-Schema)
+
+## APIs
+* [Authentication API](https://github.com/up1/soa_group6/wiki/Authentication-API)
+* [Document API](https://github.com/up1/soa_group6/wiki/Document-API)
+* [Share API](https://github.com/up1/soa_group6/wiki/Share-API)
+* [Department API](https://github.com/up1/soa_group6/wiki/Department-API)
+* [User API](https://github.com/up1/soa_group6/wiki/User-API)
+* [File API](https://github.com/up1/soa_group6/wiki/File-API)
 ***
-
-
