@@ -155,3 +155,35 @@ response
  }
 }
 ```
+## Revoke all sharing from a document
+**DELETE /documents/:id/shares/all
+
+response
+- success
+```
+{
+ "success":
+ {
+      "message": "This document has been revoked from all department."
+ }
+}
+```
+- error - when document doesn't exist in database
+```
+{
+ "error":
+ {
+      "message": "Unknown document."
+ }
+}
+```
+
+- error - when this document isn't shared to any department
+```
+{
+ "error":
+ {
+     "message": "This document is not shared to any department."
+ }
+}
+```
